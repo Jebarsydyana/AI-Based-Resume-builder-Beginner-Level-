@@ -1,0 +1,56 @@
+Below are the exact steps you should follow inside your project folder (AI_Resume or whatever name you use).
+
+📌 1. Open your project folder in VS Code
+
+Right-click your folder → Open With VS Code
+
+Or use terminal:
+
+cd ~/Desktop/AI_Resume
+code .
+
+📌 2. Create a Virtual Environment
+
+Run this inside the project folder:
+
+python3 -m venv .venv
+
+
+This will create a folder:
+
+.venv/
+
+This contains your Python environment.
+
+📌 3. Activate the Virtual Environment
+Linux / Ubuntu / macOS
+source .venv/bin/activate
+
+Windows
+.venv\Scripts\activate
+
+Your terminal will now show:
+
+(.venv) username@pc:~/Desktop/AI_Resume$
+
+📌 4. Install Required Packages Inside venv
+
+Run:
+
+pip install streamlit google-generativeai python-dotenv fpdf
+
+(If you also want DOCX support, install this too:)
+
+pip install python-docx
+
+📌 5. Create requirements.txt File
+
+This is VERY important for GitHub and deployment.
+
+Run:
+
+pip freeze > requirements.txt
+
+Now your folder will contain:
+
+requirements.txt
